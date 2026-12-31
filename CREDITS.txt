@@ -1,0 +1,2 @@
+People: Microsoft Rocketbox avatars (MIT licence, Copyright (c) Microsoft Corporation).
+Textures, sky, chandelier: Poly Haven (CC0). Sounds: BigSoundBank (CC0). 3D engine: three.js (MIT licence).
